@@ -22,6 +22,10 @@ The site deploys automatically to Netlify on every push to `main`.
 
 Pages are served under `/en/` and `/zh/` URL prefixes. The base data lives in `public/_data.json` (English). Chinese overrides are in `public/zh/_data.json` and are deep-merged on top of the base at render time.
 
+### Projects localization
+
+Projects are ordered in `projects.sections` and each section's `projects` array. The Chinese overrides merge recursively by array index, not by ID or name. When inserting, removing, or reordering sections or projects, make the same change at the same positions in both data files, including empty objects for entries without translated fields. Verify each description against its project after editing: matching array lengths alone cannot detect a reordered or mismatched translation. Section IDs, links, and images are inherited from the base data; translate reusable labels in `linkLabels` and any project types in `projectTypes` rather than overriding link arrays. The first link is the title destination; later links are displayed beside it.
+
 ## CSS
 
 Bootstrap is compiled from SCSS source so unused modules can be excluded. To enable additional Bootstrap components, add the corresponding `@import` to `public/css/bootstrap-custom.scss`.
