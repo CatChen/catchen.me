@@ -19,7 +19,7 @@ for section in sections
               each projectLink, index in projectLinks.slice(1)
                 if index
                   | , 
-                a(href=projectLink.url)= linkLabels[projectLink.label]
+                a(href=projectLink.url)= locals[projectLink.label]
               | )
         if project.type
           p(class="text-muted")= projectTypes[project.type]

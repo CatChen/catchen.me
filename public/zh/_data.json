@@ -238,10 +238,8 @@
   },
   "projects": {
     "title": "项目",
-    "linkLabels": {
-      "web": "访问网站",
-      "source": "源代码"
-    },
+    "visitWebsite": "访问网站",
+    "sourceCode": "源代码",
     "sections": [
       {
         "title": "软件项目",

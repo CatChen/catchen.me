@@ -375,12 +375,8 @@
   },
   "projects": {
     "title": "Projects",
-    "prerender": "contents",
-    "priority": 0.5,
-    "linkLabels": {
-      "web": "Visit Website",
-      "source": "Source Code"
-    },
+    "visitWebsite": "Visit Website",
+    "sourceCode": "Source Code",
     "sections": [
       {
         "id": "software",
@@ -395,11 +391,11 @@
             },
             "links": [
               {
-                "label": "web",
+                "label": "visitWebsite",
                 "url": "https://traceurl.catchen.app/"
               },
               {
-                "label": "source",
+                "label": "sourceCode",
                 "url": "https://github.com/CatChen/traceurl-web/"
               }
             ]
@@ -413,11 +409,11 @@
             },
             "links": [
               {
-                "label": "web",
+                "label": "visitWebsite",
                 "url": "https://avocadotoast.live/"
               },
               {
-                "label": "source",
+                "label": "sourceCode",
                 "url": "https://github.com/CatChen/avocadotoast.live"
               }
             ]
@@ -431,11 +427,11 @@
             },
             "links": [
               {
-                "label": "web",
+                "label": "visitWebsite",
                 "url": "https://hueexplorer.catchen.app/"
               },
               {
-                "label": "source",
+                "label": "sourceCode",
                 "url": "https://github.com/shanzhaime/hue-explorer"
               }
             ]
@@ -445,7 +441,7 @@
             "description": "An old JavaScript library with 5 key components. Async was like Promise before Promise was widely used in JavaScript. Overload simulates function overload in other languages. Central is an event emitter. GrandCentral is an event emitter with JSON pattern based event filtering. List simulates an infinite array like in Haskell.",
             "links": [
               {
-                "label": "source",
+                "label": "sourceCode",
                 "url": "https://github.com/CatChen/jsHelpers"
               }
             ]
@@ -455,7 +451,7 @@
             "description": "An old implementation of requestAnimationFrame draft before it was widely implemented by browsers.",
             "links": [
               {
-                "label": "source",
+                "label": "sourceCode",
                 "url": "https://github.com/CatChen/requestAnimationFrame"
               }
             ]
@@ -469,18 +465,20 @@
             },
             "links": [
               {
-                "label": "web",
+                "label": "visitWebsite",
                 "url": "https://catchen.me/"
               },
               {
-                "label": "source",
+                "label": "sourceCode",
                 "url": "https://github.com/CatChen/catchen.me"
               }
             ]
           }
         ]
       }
-    ]
+    ],
+    "prerender": "contents",
+    "priority": 0.5
   },
   "contents": {
     "title": "Contents",
