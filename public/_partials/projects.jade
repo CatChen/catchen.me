@@ -5,21 +5,18 @@ for section in sections
     if section.description
       p= section.description
     for project in section.projects
-      - var projectLinks = project.links || [];
+      - var projectUrls = project.urls || {};
       div(class="my-4")
         div(class="d-md-flex flex-row align-items-end")
-          if projectLinks.length
-            a(href=projectLinks[0].url class="flex-grow-1")
+          if (projectUrls.web || projectUrls.source)
+            a(href=(projectUrls.web || projectUrls.source) class="flex-grow-1")
               h2= project.name
           else
             h2(class="flex-grow-1")= project.name
-          if (projectLinks.length > 1)
+          if (projectUrls.web && projectUrls.source)
             div(class="text-muted mb-2")
               | (
-              each projectLink, index in projectLinks.slice(1)
-                if index
-                  | , 
-                a(href=projectLink.url)= locals[projectLink.label]
+              a(href=projectUrls.source)= sourceCode
               | )
         if project.type
           p(class="text-muted")= projectTypes[project.type]
