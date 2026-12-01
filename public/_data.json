@@ -410,6 +410,13 @@
             "urls": {
               "web": "https://x.ai/bot/ROZ27uspbohqdGzUj2VZc"
             }
+          },
+          {
+            "name": "Knowledge Wiki",
+            "description": "An AI-powered personal knowledge wiki that turns your notes and documents into an interconnected knowledge base. AI Skills generate summaries, organize concepts, discover connections across topics, and maintain the wiki over time. Supports semantic search through qmd and integration with Claude and Codex.",
+            "urls": {
+              "source": "https://github.com/CatChen/knowledge-wiki-template"
+            }
           }
         ]
       },
