@@ -22,6 +22,8 @@ The site deploys automatically to Netlify on every push to `main`.
 
 Pages are served under `/en/` and `/zh/` URL prefixes. The base data lives in `public/_data.json` (English). Chinese overrides are in `public/zh/_data.json` and are deep-merged on top of the base at render time.
 
+Arrays merge by index, not by ID or name. When inserting, removing, or reordering entries in the base data, update the corresponding positions in the Chinese overrides too, using empty objects where an entry has no translated fields. Check that translations still match their entries after editing.
+
 ## CSS
 
 Bootstrap is compiled from SCSS source so unused modules can be excluded. To enable additional Bootstrap components, add the corresponding `@import` to `public/css/bootstrap-custom.scss`.
