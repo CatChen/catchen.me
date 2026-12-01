@@ -1,6 +1,6 @@
 for section in sections
   section(id="#{section.id}")
-    if (sections.length > 1 || section.description)
+    if (section.title)
       h2
         | #{section.title}
     if section.description
