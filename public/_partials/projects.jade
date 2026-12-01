@@ -3,7 +3,7 @@ for section in sections
     if (section.title)
       h2
         | #{section.title}
-    if section.description
+    if (section.description)
       p
         | #{section.description}
     for project in section.projects
