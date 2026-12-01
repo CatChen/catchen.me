@@ -378,6 +378,28 @@
     "sourceCode": "Source Code",
     "sections": [
       {
+        "id": "ai",
+        "title": "AI Skills & Agents",
+        "projects": [
+          {
+            "name": "Game Curator",
+            "description": "An AI skill that learns your gaming preferences and helps you decide what to play next, which games are worth buying, and when to wait for a better deal. It can use your Steam library, wishlist, reviews, and gaming history to make personalized recommendations, including games you already own. Works with Codex and Claude Code.",
+            "urls": {
+              "source": "https://github.com/CatChen/curator-skills/tree/main/skills/game-curator",
+              "web": "https://github.com/CatChen/curator-skills#installation"
+            }
+          },
+          {
+            "name": "Book Curator",
+            "description": "An AI skill that learns your reading preferences and helps you decide what to read next, discover books worth your time, and make better use of your existing reading backlog. It can learn from your Goodreads reading history, book lists, and conversations about books you have read. Works with Codex and Claude Code.",
+            "urls": {
+              "source": "https://github.com/CatChen/curator-skills/tree/main/skills/book-curator",
+              "web": "https://github.com/CatChen/curator-skills#installation"
+            }
+          }
+        ]
+      },
+      {
         "id": "software",
         "title": "Software Projects",
         "projects": [
