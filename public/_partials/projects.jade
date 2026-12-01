@@ -1,26 +1,31 @@
 for section in sections
-  section(id=section.id)
+  section(id="#{section.id}")
     if (sections.length > 1 || section.description)
-      h2= section.title
+      h2
+        | #{section.title}
     if section.description
-      p= section.description
+      p
+        | #{section.description}
     for project in section.projects
-      - var projectUrls = project.urls || {};
       div(class="my-4")
         div(class="d-md-flex flex-row align-items-end")
-          if (projectUrls.web || projectUrls.source)
-            a(href=(projectUrls.web || projectUrls.source) class="flex-grow-1")
-              h2= project.name
+          if (project.urls.web || project.urls.source)
+            a(href="#{project.urls.web || project.urls.source}" class="flex-grow-1")
+              h2
+                | #{project.name}
           else
-            h2(class="flex-grow-1")= project.name
-          if (projectUrls.web && projectUrls.source)
+            h2(class="flex-grow-1")
+              | #{project.name}
+          if (project.urls.web && project.urls.source)
             div(class="text-muted mb-2")
               | (
-              a(href=projectUrls.source)= sourceCode
+              a(href="#{project.urls.source}")
+                | #{sourceCode}
               | )
         if project.type
-          p(class="text-muted")= projectTypes[project.type]
-        if project.image
+          p(class="text-muted")
+            | #{projectTypes[project.type]}
+        if ('image' in project)
           img(
             src="#{project.image.url}"
             srcset="#{project.image.url.replace(/_1x\.(png|jpg)$/, '_3x.$1')} 960w, #{project.image.url.replace(/_1x\.(png|jpg)$/, '_2x.$1')} 640w, #{project.image.url} 320w"
@@ -28,4 +33,5 @@ for section in sections
             class="rounded my-2"
             alt="#{project.image.alt}"
           )
-        p= project.description
+        p
+          | #{project.description}
