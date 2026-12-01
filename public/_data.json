@@ -396,6 +396,20 @@
               "source": "https://github.com/CatChen/curator-skills/tree/main/skills/book-curator",
               "web": "https://github.com/CatChen/curator-skills#installation"
             }
+          },
+          {
+            "name": "Financial Auditor",
+            "description": "An AI agent that reviews your bank and credit card transactions every week, flags unfamiliar or suspicious charges, and identifies subscriptions and fees worth reviewing. It operates in read-only mode and never moves money or changes your accounts. Available as a Grok Bot template in Early Access.",
+            "urls": {
+              "web": "https://x.ai/bot/rGkJNIOLgzCwLomJYXNeq"
+            }
+          },
+          {
+            "name": "Perk Hunter",
+            "description": "An AI agent that helps you get more value from the credit cards you already own. It creates a monthly Credit Card Playbook, recommends which card to use for different purchases, and helps you keep track of rewards, benefits, credits, and deadlines. Available as a Grok Bot template in Early Access.",
+            "urls": {
+              "web": "https://x.ai/bot/ROZ27uspbohqdGzUj2VZc"
+            }
           }
         ]
       },
